@@ -277,6 +277,12 @@ These works provide foundations and related evidence; they do not establish CEA 
 6. From pets to robots: MojiKit as a data-informed toolkit for affective HRI design. (2026). *ACM CHI*. [DOI](https://doi.org/10.1145/3772318.3790830).
 7. Nagoya University. Meet Paro, the robot baby seal. [Interview / 发明者访谈](https://en.nagoya-u.ac.jp/news/articles/voice_034/).
 
+## License / 许可协议
+
+This work is licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. See the [LICENSE](LICENSE) file for the full terms.
+
+本作品采用 **知识共享署名 4.0 国际许可协议（CC BY 4.0）** 进行许可，完整条款见 [LICENSE](LICENSE) 文件。他人可在署名的前提下自由共享、复制、改编和传播本作品。
+
 ## Citation / 引用建议
 
 whuaying. (2026). *Cognitive Expectation Alignment (CEA): A proposed design framework for AI companionship* (v0.1). https://github.com/whuaying/CEA
